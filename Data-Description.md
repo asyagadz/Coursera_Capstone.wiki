@@ -11,5 +11,5 @@ After the initial web-scraping of the data from Wikipedia, we do some cleaning a
 After that we use the following csv to get each postcode geographic coordinates /[csv ](http://cocl.us/Geospatial_data)/
 
 ## 3. Foursquare API data: 
-After obtaining the geographical coordinates of the neighborhoods of the two cities, we use those coordinates to get all venues information /venues geo coordinates, venue categories/. that Foursquare data has for the venues located within those geo coordinates provided as input. 
+After obtaining the geographical coordinates of the neighborhoods of the two cities, we use those coordinates to get all venues information /venues geo coordinates, venue categories/ that Foursquare data has for the venues located within those geo coordinates provided as input. 
 After that we use clustering as unsupervised data mining technique in order to group the existing neighborhoods based on venues' data in such a way, that neighborhoods in the same group (called a cluster) are more similar (in some sense) to each other than to those in other groups (clusters). Following this approach, we get several new clusters of neighborhoods for each of the two cities that we can compare based on the venue characteristics that fall within. 
