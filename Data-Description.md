@@ -31,6 +31,11 @@ The final data after cleaning looks like this:
 After obtaining the geographical coordinates of the neighborhoods of the two cities, we use those coordinates to get all venues information /venues geo coordinates, venue categories/ that Foursquare data has for the venues located within those geo coordinates provided as input. 
 The output we get for each of the cities and the venues is:
 
+| Neighborhood  | Neighborhood Lat | Neighborhood Log | Venue          | Venue Lat | Venue Log | Venue Category     |
+| --------------|:---------------: | ----------------:| --------------:| ---------:|----------:| ------------------:|
+| Parkwoods     | 43.753259        | -79.329656       |Brookbanks Park |43.751976  |-79.33214  | Park               |
+| Parkwoods     | 43.753259        | -79.329656       |KFC             |43.754387  |-79.333021 |Fast-food restaurant|
+| Parkwoods     | 43.753259        | -79.329656       |Variety Store   |43.751974  |-79.333114 |Food & Drink Shop   |
 
 
 After that we use clustering as unsupervised data mining technique in order to group the existing neighborhoods based on venues' data in such a way, that neighborhoods in the same group (called a cluster) are more similar (in some sense) to each other than to those in other groups (clusters). Following this approach, we get several new clusters of neighborhoods for each of the two cities that we can compare based on the venue characteristics that fall within. 
