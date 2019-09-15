@@ -11,12 +11,6 @@ The data we get after the extraction from the JSON file is in the following form
 | Bronx        | Co-op City     | 40.874294     |-73.829939 |
 | Bronx        | Eastchester    | 40.887556     |-73.827806 |
 
-**Borough	Neighborhood	Latitude	Longitude**
-Bronx	Wakefield	40.894705	-73.847201
-Bronx	Co-op City	40.874294	-73.829939
-Bronx	Eastchester	40.887556	-73.827806
-Bronx	Fieldston	40.895437	-73.905643
-Bronx	Riverdale	40.890834	-73.912585
 
 ## 2. Toronto data
 Get Toronto's data for the neighborhoods from the [Wiki page](https://en.wikipedia.org/wiki/List_of_postal_codes_of_Canada:_M)
@@ -26,14 +20,12 @@ After that we use the following csv to get each postcode geographic coordinates 
 
 The final data after cleaning looks like this:
 
+| Postcode  | Borough         | Neighborhood               | Latitude  | Longitude |
+| ----------|:---------------:| --------------------------:| ---------:| ---------:| 
+| M3A       | North York      | Parkwoods                  |43.753259  |-79.329656 |
+| M4A       | North York      | Victoria Village           |43.725882  |-79.315572 |
+| M5A       | Downtown Toronto| Harbourfront, Regent Park  |43.654260  |-79.360636 |
 
-
-**Postcode	Borough	         Neighbourhood	                  Latitude	Longitude**
-M3A	      North York	   Parkwoods	                  43.753259	-79.329656
-M4A	      North York	  Victoria Village	          43.725882	-79.315572
-M5A	      Downtown Toronto	 Harbourfront, Regent Park	  43.654260	-79.360636
-M6A	      North York	 Lawrence Heights, Lawrence Manor 43.718518	-79.464763
-M7A	      Queen's Park	 Queen's Park	                  43.662301	-79.389494
 
 ## 3. Foursquare API data: 
 After obtaining the geographical coordinates of the neighborhoods of the two cities, we use those coordinates to get all venues information /venues geo coordinates, venue categories/ that Foursquare data has for the venues located within those geo coordinates provided as input. 
